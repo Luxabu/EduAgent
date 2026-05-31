@@ -1,0 +1,67 @@
+# ==========================================
+# 1. BẢO MẬT: Tuyệt đối không đẩy file chứa API Key lên Git
+# ==========================================
+.env
+*.env
+config.json
+secret.py
+
+# ==========================================
+# 2. DỮ LIỆU DỰ ÁN: Không đẩy Database local lên Git
+# ==========================================
+# Tránh việc mỗi lần bạn chạy thử, DB thay đổi làm Git báo modify liên tục
+data/
+*.db
+*.sqlite
+faiss_index/
+chroma_db/
+
+# ==========================================
+# 3. PYTHON: Các file rác tự sinh khi chạy Python
+# ==========================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# ==========================================
+# 4. GIAO DIỆN & IDE: File cấu hình của bộ gõ code
+# ==========================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# ==========================================
+# 5. FRONTEND: Node.js & Build artifacts
+# ==========================================
+node_modules/
+package-lock.json
+npm-debug.log
+yarn-error.log
+.next/
+.nuxt/
+dist/
+build/
+*.bundle.js
+
+# ==========================================
+# 5. HỆ ĐIỀU HÀNH: File rác của Windows / Mac
+# ==========================================
+.DS_Store
+Thumbs.db

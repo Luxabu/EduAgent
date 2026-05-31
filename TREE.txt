@@ -1,0 +1,35 @@
+# Cây cấu trúc thư mục
+
+```
+Final/
+├─ .git/
+├─ .gitignore
+├─ api/
+│  └─ routes/
+│     ├─ explain.py
+│     ├─ path.py
+│     └─ quiz.py
+├─ data/
+├─ explain/
+│  ├─ mainExplain.py
+│  ├─ promt.py
+  │  └─ tools/ (empty)
+├─ frontend/
+│  ├─ app.py
+│  └─ pages/
+│     ├─ explain_page.py
+│     ├─ path_page.py
+│     └─ quiz_page.py
+├─ path/
+├─ quiz/
+│  ├─ mainQuiz.py
+│  ├─ promt.py
+│  └─ tools/ (empty)
+├─ README.MD
+├─ requirements.txt
+├─ shared/
+│  ├─ config.py
+│  ├─ llm.py
+  └─ memory.py
+└─ venv/
+```
